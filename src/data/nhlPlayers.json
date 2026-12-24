@@ -4564,59 +4564,6 @@
     }
   },
   {
-    "id": 8484231,
-    "nhlId": 8484231,
-    "name": "Charlie Stramel",
-    "nhlTeam": "MIN",
-    "capHit": 3500000,
-    "positions": [
-      "C",
-      "F",
-      "UTIL"
-    ],
-    "primaryPosition": "C",
-    "playerType": "skater",
-    "injuryStatus": "ACTIVE",
-    "headshotUrl": "https://assets.nhle.com/mugs/nhl/latest/8484231.png",
-    "actualStats": {
-      "skater": {
-        "gamesPlayed": 0,
-        "goals": 0,
-        "assists": 0,
-        "points": 0,
-        "plusMinus": 0,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 0,
-        "shortHandedPoints": 0,
-        "shots": 0,
-        "hits": 0,
-        "blockedShots": 0,
-        "penaltyMinutes": 0,
-        "shootingPctg": 0.1
-      }
-    },
-    "projections": {
-      "rosGamesRemaining": 43,
-      "rosGoals": 6,
-      "rosAssists": 10,
-      "rosPoints": 16,
-      "rosPlusMinus": 0,
-      "rosPPP": 2,
-      "rosSOG": 55,
-      "rosHits": 30,
-      "rosBlocks": 20,
-      "rosPIM": 16,
-      "sdPlayingTimePct": 0.2,
-      "sdGoalRate": 0.25,
-      "sdAssistRate": 0.2,
-      "sdSOGRate": 0.15,
-      "sdHitRate": 0.2,
-      "sdBlockRate": 0.2,
-      "sdPIMRate": 0.25,
-      "sdPlusMinus": 8
-    }
-  },
-  {
     "id": 8475455,
     "nhlId": 8475455,
     "name": "Brenden Dillon",
@@ -26125,59 +26072,6 @@
     }
   },
   {
-    "id": 8486141,
-    "nhlId": 8486141,
-    "name": "Lucas Wahlin",
-    "nhlTeam": "WPG",
-    "capHit": 3500000,
-    "positions": [
-      "RW",
-      "F",
-      "UTIL"
-    ],
-    "primaryPosition": "RW",
-    "playerType": "skater",
-    "injuryStatus": "ACTIVE",
-    "headshotUrl": "https://assets.nhle.com/mugs/nhl/latest/8486141.png",
-    "actualStats": {
-      "skater": {
-        "gamesPlayed": 0,
-        "goals": 0,
-        "assists": 0,
-        "points": 0,
-        "plusMinus": 0,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 0,
-        "shortHandedPoints": 0,
-        "shots": 0,
-        "hits": 0,
-        "blockedShots": 0,
-        "penaltyMinutes": 0,
-        "shootingPctg": 0.1
-      }
-    },
-    "projections": {
-      "rosGamesRemaining": 43,
-      "rosGoals": 6,
-      "rosAssists": 10,
-      "rosPoints": 16,
-      "rosPlusMinus": 0,
-      "rosPPP": 2,
-      "rosSOG": 55,
-      "rosHits": 30,
-      "rosBlocks": 20,
-      "rosPIM": 16,
-      "sdPlayingTimePct": 0.2,
-      "sdGoalRate": 0.25,
-      "sdAssistRate": 0.2,
-      "sdSOGRate": 0.15,
-      "sdHitRate": 0.2,
-      "sdBlockRate": 0.2,
-      "sdPIMRate": 0.25,
-      "sdPlusMinus": 8
-    }
-  },
-  {
     "id": 8483711,
     "nhlId": 8483711,
     "name": "Domenic DiVincentiis",
@@ -36154,8 +36048,8 @@
       "skater": {
         "gamesPlayed": 36,
         "goals": 9,
-        "assists": 24,
-        "points": 33,
+        "assists": 25,
+        "points": 34,
         "plusMinus": 17,
         "powerPlayGoals": 2,
         "powerPlayPoints": 5,
@@ -36171,10 +36065,10 @@
     "projections": {
       "rosGamesRemaining": 46,
       "rosGoals": 12,
-      "rosAssists": 31,
-      "rosPoints": 42,
+      "rosAssists": 32,
+      "rosPoints": 43,
       "rosPlusMinus": 22,
-      "rosPPP": 13,
+      "rosPPP": 14,
       "rosSOG": 152,
       "rosHits": 74,
       "rosBlocks": 97,
